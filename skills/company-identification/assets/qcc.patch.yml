@@ -1,0 +1,12 @@
+- insert:
+    - id: mcp-qcc-company
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: qcc-company
+        transport: streamable-http
+        url: https://agent.qcc.com/mcp/company/stream
+        headers:
+          Authorization: !!js "'Bearer ' + process.env.QCC_API_KEY"
+        toolCallTimeoutMs: 15000
+        reconnect:
+          enabled: false

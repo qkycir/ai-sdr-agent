@@ -1,0 +1,19 @@
+[
+  {
+    "company_name": null,
+    "industry": null,
+    "area": null,
+    "contact_name": null,
+    "contact_title": null,
+    "phone": null,
+    "intent_level": "high",
+    "intent_reason": "客户主动推进或确认具体安排。T06「我想下周先试用一个账号，麻烦把试用流程发给我。」，T04「大场景渲染太慢，给客户交图经常要等到晚上。」，T06「我想下周先试用一个账号」",
+    "demand_summary": "个人接设计单，需解决大场景渲染慢、交图常等到晚上的问题；希望下周先试用一个账号并获取试用流程。",
+    "mendian": null,
+    "shejishi": null,
+    "call_time": null,
+    "next_action": "客户希望下周先试用一个账号，并要求发送试用流程。",
+    "confidence_score": 1,
+    "need_human_review": false
+  }
+]

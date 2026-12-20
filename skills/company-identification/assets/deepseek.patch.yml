@@ -1,0 +1,15 @@
+- id: agent-default-model
+  config:
+    provider: deepseek-official
+    model: deepseek-flash
+- id: web
+  config:
+    searchProvider: deepseek-official
+    fetchProvider: http
+- id: web-search-deepseek
+  config:
+    model: deepseek-flash
+    apiKeyEnv: DEEPSEEK_API_KEY
+- id: tool-web
+  config:
+    search: true
